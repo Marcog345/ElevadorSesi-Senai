@@ -1,0 +1,157 @@
+/* Paleta de Cores Institucionais e Definições Gerais */
+:root {
+    --azul-sesi: #ffffff;
+    --vermelho-senai: #ffffff;
+    --cinza-painel: #006cb5;
+    --cinza-texto: #000000;
+    --vermelho-alerta: #dc3545;
+    --verde-add: #c3eeff;
+    --amarelo-reset: #ff6969;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    
+    /* Imagem de fundo enviada por você */
+    background-image: url('https://www.ap.senai.br/wp-content/uploads/2019/02/faturamento-da-ind%C3%BAstria.jpg');
+    
+    /* Configurações para a imagem cobrir toda a tela perfeitamente */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.painel {
+    background: var(--cinza-painel);
+    padding: 30px;
+    border-radius: 12px;
+    /* Sombra projetada para destacar o painel sobre a imagem de fundo */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 350px;
+    position: relative; 
+    /* Detalhe superior em Vermelho SENAI */
+    border-top: 6px solid var(--vermelho-senai); 
+}
+
+/* Estilização do Logo no Canto Superior Direito */
+.logo-container {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 80px; 
+    height: auto;
+}
+
+.logo-img {
+    width: 100%;
+    height: auto;
+    opacity: 0.9;
+}
+
+/* Títulos e Cores de Marca */
+h1 {
+    font-size: 22px;
+    margin-top: 30px; 
+    margin-bottom: 5px;
+    color: var(--cinza-texto);
+}
+
+.cor-sesi {
+    color: var(--azul-sesi);
+    font-weight: bold;
+}
+
+.cor-senai {
+    color: var(--vermelho-senai);
+    font-weight: bold;
+}
+
+.subtitulo {
+    font-size: 16px;
+    font-weight: normal;
+    color: #000000;
+}
+
+/* Display de Carga */
+.display-carga {
+    font-size: 56px;
+    font-weight: bold;
+    margin: 20px 0;
+    color: var(--cinza-texto);
+    background: #f8f9fa;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Alerta de SobreCarga */
+.alerta {
+    color: white;
+    background-color: var(--vermelho-alerta);
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 18px;
+    display: none; 
+    margin-bottom: 15px;
+    animation: piscar 1s infinite;
+}
+
+@keyframes piscar {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* Painel de Controles e Botões */
+.controles {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Botões de Adicionar Peso */
+.btn-add {
+    background-color: var(--verde-add);
+    color: white;
+}
+
+.btn-add:hover { background-color: #1b579b; }
+
+.btn-add:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+/* Botão de Reset */
+#btn-resetar {
+    background-color: var(--amarelo-reset);
+    color: #212529;
+    margin-top: 10px;
+}
+
+#btn-resetar:hover { background-color: #ff0000; }
+
+.rodape {
+    font-size: 12px;
+    color: #777;
+    margin-top: 25px;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESI/SENAI Elevador - Monitoramento v2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="painel">
+        <div class="logo-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vD2mP9TW72FP5c259XzShIy4XnnYKiFH9Q&s" alt="Logo SESI/SENAI" class="logo-img">
+        </div>
+
+        <h1>
+            <span class="cor-sesi">SESI</span> / 
+            <span class="cor-senai">SENAI</span>
+            <br>
+            <span class="subtitulo">Elevador de Acessibilidade</span>
+        </h1>
+        
+        <div id="alerta-sobrecarga" class="alerta">⚠ SOBRECARGA ⚠</div>
+        
+        <div class="display-carga">
+            <span id="peso">0</span> kg
+        </div>
+        
+        <div class="controles">
+            <button id="btn-add-10"  class="btn-add" onclick="adicionarCarga10()">Adicionar +10kg</button>
+            <button id="btn-add-50"  class="btn-add" onclick="adicionarCarga50()">Adicionar +50kg</button>
+            <button id="btn-add-100" class="btn-add" onclick="adicionarCarga100()">Adicionar +100kg</button>
+            <button id="btn-resetar" onclick="resetarCarga()">Resetar / Zerar Carga</button>
+        </div>
+        
+        <div class="rodape">Sistema de Monitoramento Integrado v2.0</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
